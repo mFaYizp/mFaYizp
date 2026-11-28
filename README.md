@@ -1,25 +1,20 @@
-<h1 align="center">Hi 👋, I'm Mohammed Fayiz</h1>
-<h3 align="center">Full-Stack Product Engineer. I help startups and businesses ship web apps, mobile apps, APIs and Shopify stores end to end.</h3>
+<h1 align="center">Mohammed Fayiz</h1>
+<h3 align="center">Full-Stack Product Engineer. A lot of what I build replaces a spreadsheet.</h3>
 
-## 🛠️ What I build
+## Recent work
 
-- **SaaS products and MVPs**, from first schema to first users
-- **Shopify stores**: custom Liquid themes, Storefront API builds, and Zoho Inventory integrations
-- **Internal tools**: ERP, CRM, HR, booking and property management systems
-- **Mobile apps** for iOS and Android (React Native or native Kotlin)
-- **APIs and backends** in NestJS, Node.js or Go
-- **Fast, animated websites** in Next.js
+Built and deployed solo, from schema to production:
 
-## 🚀 Recent work
+- **Multi-property hostel platform.** The rent ledger is stored in integer paise and is append-only, so any balance can be traced line by line. Payments settle oldest charge first, and database constraints make double-booking a bed impossible. Next.js, PostgreSQL, Drizzle.
+- **Farm ERP.** Multi-tenant NestJS and PostgreSQL with batch tracking and GST invoice PDFs. It talks to farm devices over MQTT.
+- **Go API** with a native Android client in Kotlin.
 
-Designed, built and deployed solo, from database schema to production.
+At Mikado:
 
-- **Multi-property hostel platform**: bed-level occupancy with floor plans, an append-only rent ledger that stays correct through partial payments, HRA-ready rent receipts, and role-based access per property
-- **Farm ERP (SaaS-ready)**: multi-tenant, batch tracking, GST invoicing, IoT automation over MQTT, CI/CD and structured logging
-- **Shopify store + Zoho Inventory**: a client build end to end, with a custom Liquid theme, Storefront and Admin GraphQL API work, and a custom Zoho Inventory API sync
-- **Go API + native Android app**
+- **A client's Shopify store** on a custom Liquid theme, with a Zoho Inventory sync written against the Shopify Admin GraphQL and Zoho APIs.
+- **The studio's HR system**, covering attendance, leave and payroll.
 
-## 📦 Toolbox
+## Toolbox
 
 **Languages:** `TypeScript` `JavaScript` `Go` `Kotlin`
 
@@ -31,12 +26,10 @@ Designed, built and deployed solo, from database schema to production.
 
 **Data:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Drizzle`
 
-**Infra & quality:** `Docker` `AWS` `DigitalOcean` `Vitest` `CI/CD`
+**Infra:** `Docker` `AWS` `DigitalOcean` `Vitest` `CI/CD`
 
-## 🤝 How I work
+## Notes
 
-A clear written scope before any code, regular demos while I build, clean code you fully own, and documentation at handover.
+I design the schema before any screen. My degree is in English Literature, which shows in specs and pull requests people can actually read.
 
-## 📫 Get in touch
-
-Have something to build? Message me on [LinkedIn](https://www.linkedin.com/in/mfayizp) or see my work at [mfayiz.vercel.app](https://mfayiz.vercel.app).
+[LinkedIn](https://www.linkedin.com/in/mfayizp) · [mfayiz.vercel.app](https://mfayiz.vercel.app)
