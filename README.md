@@ -1,9 +1,10 @@
 <h1 align="center">Hi 👋, I'm Mohammed Fayiz</h1>
-<h3 align="center">Full-Stack Product Engineer. I help startups and businesses ship web apps, APIs and mobile apps end to end.</h3>
+<h3 align="center">Full-Stack Product Engineer. I help startups and businesses ship web apps, mobile apps, APIs and Shopify stores end to end.</h3>
 
 ## 🛠️ What I build
 
 - **SaaS products and MVPs**, from first schema to first users
+- **Shopify e-commerce stores**, connected to inventory systems like Zoho Inventory
 - **Internal tools**: ERP, CRM, HR, booking and property management systems
 - **Mobile apps** for iOS and Android (React Native or native Kotlin)
 - **APIs and backends** in NestJS, Node.js or Go
@@ -15,6 +16,7 @@ Designed, built and deployed solo, from database schema to production.
 
 - **Multi-property hostel platform**: bed-level occupancy with floor plans, an append-only rent ledger that stays correct through partial payments, HRA-ready rent receipts, and role-based access per property
 - **Farm ERP (SaaS-ready)**: multi-tenant, batch tracking, GST invoicing, IoT automation over MQTT, CI/CD and structured logging
+- **Shopify store + Zoho Inventory**: a client e-commerce build, end to end
 - **Go API + native Android app**
 
 ## 📦 Toolbox
@@ -24,6 +26,8 @@ Designed, built and deployed solo, from database schema to production.
 **Frontend:** `Next.js` `React` `React Native` `Tailwind CSS` `GSAP` `Framer Motion` `Three.js`
 
 **Backend:** `NestJS` `Node.js` `Express` `REST` `GraphQL` `Socket.IO`
+
+**E-commerce:** `Shopify` `Zoho Inventory`
 
 **Data:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Drizzle`
 
