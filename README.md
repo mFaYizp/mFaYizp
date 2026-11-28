@@ -7,7 +7,10 @@ Built and deployed solo, from schema to production:
 
 - **Multi-property hostel platform.** The rent ledger is stored in integer paise and is append-only, so any balance can be traced line by line. Payments settle oldest charge first, and database constraints make double-booking a bed impossible. Next.js, PostgreSQL, Drizzle.
 - **Farm ERP.** Multi-tenant NestJS and PostgreSQL with batch tracking and GST invoice PDFs. It talks to farm devices over MQTT.
-- **Go API** with a native Android client in Kotlin.
+
+In progress:
+
+- **Ride platform.** A Go API on PostgreSQL and PostGIS with a native Android app in Kotlin and Jetpack Compose. One OpenAPI contract generates both the server and the client.
 
 At Mikado:
 
