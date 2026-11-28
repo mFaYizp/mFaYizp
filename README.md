@@ -11,7 +11,7 @@ Built and deployed solo, from schema to production:
 
 At Mikado:
 
-- **A client's Shopify store** (200+ SKUs) on a custom Liquid theme, with a Zoho Inventory sync written against the Shopify Admin GraphQL and Zoho APIs.
+- **A client's Shopify store** (200+ SKUs) on a custom Liquid theme, with a Zoho Inventory sync written against the Shopify Admin GraphQL and Zoho APIs. The sync also handles bundled (composite) products.
 - **The studio's HR system**, covering attendance, leave and payroll.
 
 ## Toolbox
