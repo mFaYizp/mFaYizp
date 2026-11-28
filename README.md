@@ -4,7 +4,7 @@
 ## 🛠️ What I build
 
 - **SaaS products and MVPs**, from first schema to first users
-- **Shopify e-commerce stores**, connected to inventory systems like Zoho Inventory
+- **Shopify stores**: custom Liquid themes, Storefront API builds, and Zoho Inventory integrations
 - **Internal tools**: ERP, CRM, HR, booking and property management systems
 - **Mobile apps** for iOS and Android (React Native or native Kotlin)
 - **APIs and backends** in NestJS, Node.js or Go
@@ -16,7 +16,7 @@ Designed, built and deployed solo, from database schema to production.
 
 - **Multi-property hostel platform**: bed-level occupancy with floor plans, an append-only rent ledger that stays correct through partial payments, HRA-ready rent receipts, and role-based access per property
 - **Farm ERP (SaaS-ready)**: multi-tenant, batch tracking, GST invoicing, IoT automation over MQTT, CI/CD and structured logging
-- **Shopify store + Zoho Inventory**: a client e-commerce build, end to end
+- **Shopify store + Zoho Inventory**: a client build end to end, with a custom Liquid theme, Storefront and Admin GraphQL API work, and a custom Zoho Inventory API sync
 - **Go API + native Android app**
 
 ## 📦 Toolbox
@@ -27,7 +27,7 @@ Designed, built and deployed solo, from database schema to production.
 
 **Backend:** `NestJS` `Node.js` `Express` `REST` `GraphQL` `Socket.IO`
 
-**E-commerce:** `Shopify` `Zoho Inventory`
+**E-commerce:** `Shopify` `Liquid` `Storefront API` `Zoho Inventory`
 
 **Data:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Drizzle`
 
