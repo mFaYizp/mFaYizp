@@ -1,24 +1,38 @@
 <h1 align="center">Hi 👋, I'm Mohammed Fayiz</h1>
-<h3 align="center">Building bridges with code, fueled by passion and learning every line of the way.</h3>
+<h3 align="center">Full-Stack Product Engineer. I help startups and businesses ship web apps, APIs and mobile apps end to end.</h3>
 
-- 🌱 I’m currently learning `Web3`
+## 🛠️ What I build
 
-- 💬 Ask me about `Next.js` `React Native`
+- **SaaS products and MVPs**, from first schema to first users
+- **Internal tools**: ERP, CRM, HR, booking and property management systems
+- **Mobile apps** for iOS and Android (React Native or native Kotlin)
+- **APIs and backends** in NestJS, Node.js or Go
+- **Fast, animated websites** in Next.js
+
+## 🚀 Recent work
+
+Designed, built and deployed solo, from database schema to production.
+
+- **Multi-property hostel platform**: bed-level occupancy with floor plans, an append-only rent ledger that stays correct through partial payments, HRA-ready rent receipts, and role-based access per property
+- **Farm ERP (SaaS-ready)**: multi-tenant, batch tracking, GST invoicing, IoT automation over MQTT, CI/CD and structured logging
+- **Go API + native Android app**
 
 ## 📦 Toolbox
 
-**Languages:** `JavaScript` `TypeScript` `Go` `C` `Java` 
+**Languages:** `TypeScript` `JavaScript` `Go` `Kotlin`
 
-**Frontend Development:** `React` `Next.js` `React Native` `Tailwind` `SCSS` `ThreeJs` `GSAP` `Framer Motion`
- 
-**Backend Development:** `Nest.js` `Express.js` `Rest API` `GraphQL` `Socket IO`
+**Frontend:** `Next.js` `React` `React Native` `Tailwind CSS` `GSAP` `Framer Motion` `Three.js`
 
-**Databases:** `Mongo DB` `PostgreSQL` `MySQL` `Redis` `Prisma`
+**Backend:** `NestJS` `Node.js` `Express` `REST` `GraphQL` `Socket.IO`
 
-**Others:**  `AWS` `Digital Ocean` `Docker`
+**Data:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Drizzle`
 
-## 📫 Contact
+**Infra & quality:** `Docker` `AWS` `DigitalOcean` `Vitest` `CI/CD`
 
- For a quick response, DM me on [Instagram](https://www.instagram.com/faayzz.__/) or [LinkedIn](www.linkedin.com/in/mfayizp). 
+## 🤝 How I work
 
-##
+A clear written scope before any code, regular demos while I build, clean code you fully own, and documentation at handover.
+
+## 📫 Get in touch
+
+Have something to build? Message me on [LinkedIn](https://www.linkedin.com/in/mfayizp) or see my work at [mfayiz.vercel.app](https://mfayiz.vercel.app).
