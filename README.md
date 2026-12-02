@@ -14,7 +14,7 @@ In progress:
 
 At Mikado:
 
-- **A client's Shopify store** (200+ SKUs) on a custom Liquid theme, with a Zoho Inventory sync written against the Shopify Admin GraphQL and Zoho APIs. The sync also handles bundled (composite) products.
+- **A client's Shopify store** (450+ items, 120 bundles) on a customised Dawn theme, connected to Zoho Inventory: products, orders and stock sync between the two, bundles included.
 - **The studio's HR system**, covering attendance, leave and payroll.
 
 ## Toolbox
