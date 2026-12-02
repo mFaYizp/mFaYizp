@@ -25,7 +25,7 @@ At Mikado:
 
 **Backend:** `NestJS` `Node.js` `Express` `REST` `GraphQL` `Socket.IO`
 
-**E-commerce:** `Shopify` `Liquid` `Storefront API` `Zoho Inventory`
+**E-commerce:** `Shopify` `Liquid` `Zoho Inventory`
 
 **Data:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Drizzle`
 
