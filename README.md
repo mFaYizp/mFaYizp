@@ -1,5 +1,5 @@
 <h1 align="center">Mohammed Fayiz</h1>
-<h3 align="center">Full-Stack Product Engineer. A lot of what I build replaces a spreadsheet.</h3>
+<h3 align="center">Full-Stack Developer. A lot of what I build replaces a spreadsheet.</h3>
 
 ## Recent work
 
